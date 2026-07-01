@@ -1,0 +1,13 @@
+PaymentMethod,InternetService,customer_count,churn_rate_pct,avg_monthly_charges
+Electronic check,Fiber optic,1595,53.23,89.68
+Mailed check,Fiber optic,258,42.64,86.53
+Electronic check,DSL,648,31.94,53.55
+Bank transfer (automatic),Fiber optic,646,28.95,94.73
+Credit card (automatic),Fiber optic,597,25.29,95.0
+Mailed check,DSL,613,20.72,54.05
+Electronic check,No,122,12.3,21.28
+Credit card (automatic),DSL,594,12.12,63.01
+Mailed check,No,741,9.58,20.7
+Bank transfer (automatic),DSL,566,9.36,62.55
+Bank transfer (automatic),No,332,5.42,21.53
+Credit card (automatic),No,331,2.72,21.42

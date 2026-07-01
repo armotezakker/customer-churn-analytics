@@ -1,0 +1,7 @@
+tenure_band,total_customers,churned_customers,churn_rate_pct,avg_monthly_charges,avg_total_charges,most_common_contract
+0-12,2186,1037.0,47.44,56.1,275.23,Month-to-month
+13-24,1024,294.0,28.71,61.36,1126.26,Month-to-month
+25-36,832,180.0,21.63,65.58,1990.2,Month-to-month
+37-48,762,145.0,19.03,66.32,2827.47,Month-to-month
+49-60,832,120.0,14.42,70.55,3848.13,One year
+60+,1407,93.0,6.61,75.95,5180.67,Two year

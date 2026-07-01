@@ -1,0 +1,6 @@
+SeniorCitizen,Partner,Dependents,tenure_band,Contract,customer_count,churn_rate_pct
+1,Yes,No,0-12,Month-to-month,81,69.14
+1,No,No,0-12,Month-to-month,224,68.75
+1,No,No,13-24,Month-to-month,95,56.84
+0,Yes,No,0-12,Month-to-month,170,53.53
+1,No,No,37-48,Month-to-month,37,51.35

@@ -1,0 +1,4 @@
+Contract,customer_count,churn_rate_pct,arpu_monthly_charges,estimated_mrr,avg_ltv_churned_customers,median_tenure_months
+Month-to-month,3875,42.71,66.4,136447.05,1164.46,12.0
+One year,1473,11.27,65.05,81698.15,4066.21,44.0
+Two year,1695,2.83,60.77,98840.55,5432.36,64.0
